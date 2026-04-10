@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Lead Manager API Tests" verbose="1">
+    <listeners>
+        <listener class-name="com.leadmanager.api.listener.ApiTestListener"/>
+    </listeners>
+    <test name="API">
+        <classes>
+            <class name="com.leadmanager.api.tests.LoginApiTest"/>
+            <class name="com.leadmanager.api.tests.LeadsApiTest"/>
+        </classes>
+    </test>
+</suite>
